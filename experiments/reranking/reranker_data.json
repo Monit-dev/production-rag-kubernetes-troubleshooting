@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "topic": "CrashLoopBackOff",
+        "text": "Kubernetes Troubleshooting Guide\n\n1. CrashLoopBackOff\n\nCrashLoopBackOff occurs when a container repeatedly starts\nand crashes. Kubernetes attempts to restart the container\nwith increasing delays.\n\nCommon causes include application errors, missing environment\nvariables, incorrect configurations, and failed dependencies.\n\nTo troubleshoot, use:\n\nkubectl logs <pod-name>\nkubectl describe pod <pod-name>"
+    },
+    {
+        "id": 2,
+        "topic": "ImagePullBackOff",
+        "text": "Kubernetes Troubleshooting Guide\n\n2. ImagePullBackOff\n\nImagePullBackOff occurs when Kubernetes cannot pull a\ncontainer image from the configured container registry.\n\nCommon causes include incorrect image names, invalid tags,\nauthentication failures, and registry connectivity issues.\n\nTo troubleshoot, verify the image name, check registry\ncredentials, and inspect pod events."
+    },
+    {
+        "id": 3,
+        "topic": "Pending Pods",
+        "text": "Kubernetes Troubleshooting Guide\n\n3. Pending Pods\n\nA pod remains in Pending state when Kubernetes cannot\nschedule it onto a node.\n\nCommon causes include insufficient CPU or memory,\nnode selectors that match no nodes, and unbound persistent\nvolume claims.\n\nTo troubleshoot, use:\n\nkubectl describe pod <pod-name>\nkubectl get nodes"
+    }
+]

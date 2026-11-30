@@ -1,0 +1,82 @@
+Kubernetes Troubleshooting Guide
+
+1. CrashLoopBackOff
+
+CrashLoopBackOff occurs when a container repeatedly starts
+and crashes. Kubernetes attempts to restart the container
+with increasing delays.
+
+Common causes include application errors, missing environment
+variables, incorrect configurations, and failed dependencies.
+
+To troubleshoot, use:
+
+kubectl logs <pod-name>
+kubectl describe pod <pod-name>
+
+Important distinction:
+
+CrashLoopBackOff is a Kubernetes pod/container restart state,
+not a specific root cause.
+
+A container can enter CrashLoopBackOff because of application
+crashes, configuration errors, missing dependencies, or
+OOMKilled events.
+
+When investigating CrashLoopBackOff, first inspect the
+container logs and pod events to identify the actual
+termination reason.
+
+If the previous termination reason is OOMKilled, investigate
+memory consumption and container memory limits.
+
+2. ImagePullBackOff
+
+ImagePullBackOff occurs when Kubernetes cannot pull a
+container image from the configured container registry.
+
+Common causes include incorrect image names, invalid tags,
+authentication failures, and registry connectivity issues.
+
+To troubleshoot, verify the image name, check registry
+credentials, and inspect pod events.
+
+3. Pending Pods
+
+A pod remains in Pending state when Kubernetes cannot
+schedule it onto a node.
+
+Common causes include insufficient CPU or memory,
+node selectors that match no nodes, and unbound persistent
+volume claims.
+
+To troubleshoot, use:
+
+kubectl describe pod <pod-name>
+kubectl get nodes
+
+4. OOMKilled
+
+OOMKilled occurs when a container is terminated because it
+uses more memory than its configured memory limit. Kubernetes
+may restart the container, and repeated OOMKilled events can
+cause the pod to enter CrashLoopBackOff.
+
+Common causes include application memory leaks, unexpectedly
+high memory consumption, large workloads, and memory limits
+that are too low for the application.
+
+To investigate, use:
+
+kubectl describe pod <pod-name>
+kubectl logs <pod-name> --previous
+
+In the pod description, inspect the container's Last State
+and verify whether the termination reason is OOMKilled.
+Review the container's memory requests and limits, and check
+the application's memory consumption.
+
+To resolve the issue, identify and reduce excessive memory
+usage in the application, or adjust the container memory
+limit when appropriate. Ensure the configured limit matches
+the application's actual memory requirements.

@@ -1,0 +1,19 @@
+
+# Core API
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.3
+
+# LLM and embeddings
+google-genai==3.5.0
+sentence-transformers==6.3.0
+fastembed==0.9.1
+
+# Vector database
+qdrant-client==1.20.0
+
+# Configuration
+python-dotenv==1.2.4
+
+# Used by legacy ingestion experiments
+langchain-text-splitters==1.1.3

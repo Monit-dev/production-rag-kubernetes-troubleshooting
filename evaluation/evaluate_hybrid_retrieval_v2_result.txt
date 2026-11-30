@@ -1,0 +1,1387 @@
+Hybrid evaluation environment initialized!
+Total evaluation queries: 30
+Loading CrossEncoder model...
+CrossEncoder loaded successfully!
+
+============================================================
+QUERY 1
+Query: Why does my Kubernetes pod keep restarting?
+Expected topic: CrashLoopBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7490)
+Rank 2: OOMKilled (Score: 0.7098)
+Rank 3: Pending Pods (Score: 0.6768)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 1.5757)
+Rank 2: OOMKilled (Score: 1.3173)
+Rank 3: Pending Pods (Score: 0.3992)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032258)
+Rank 3: Pending Pods (RRF Score: 0.031746)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: 7.2397)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: 6.9186)
+Rank 3: Pending Pods (CrossEncoder Score: 4.8752)
+Best CrossEncoder score: 7.2397
+Top Cross-Encoder score: 7.239694595336914
+Second Cross-Encoder score: 6.918630123138428
+Score margin: 0.32106447219848633
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 2
+Query: Why can't Kubernetes download my image?
+Expected topic: ImagePullBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.7477)
+Rank 2: Pending Pods (Score: 0.6654)
+Rank 3: CrashLoopBackOff (Score: 0.6523)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 2.5048)
+Rank 2: CrashLoopBackOff (Score: 0.1934)
+Rank 3: Pending Pods (Score: 0.1902)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: ImagePullBackOff (RRF Score: 0.032787)
+Rank 2: Pending Pods (RRF Score: 0.032002)
+Rank 3: CrashLoopBackOff (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 4.9902)
+Rank 2: Pending Pods (CrossEncoder Score: -2.9492)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -3.0104)
+Best CrossEncoder score: 4.9902
+Top Cross-Encoder score: 4.990154266357422
+Second Cross-Encoder score: -2.9492475986480713
+Score margin: 7.939401865005493
+
+Dense dimensions: 768
+Sparse indices: 3
+Sparse values: 3
+
+============================================================
+QUERY 3
+Query: Why is my pod stuck waiting for a node?
+Expected topic: Pending Pods
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7218)
+Rank 2: ImagePullBackOff (Score: 0.6555)
+Rank 3: CrashLoopBackOff (Score: 0.6460)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 2.5968)
+Rank 2: CrashLoopBackOff (Score: 0.2071)
+Rank 3: OOMKilled (Score: 0.2058)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032002)
+Rank 3: ImagePullBackOff (RRF Score: 0.016129)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 3.0119)
+Rank 2: OOMKilled (CrossEncoder Score: -5.2159)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -7.5928)
+Rank 4: ImagePullBackOff (CrossEncoder Score: -8.7253)
+Best CrossEncoder score: 3.0119
+Top Cross-Encoder score: 3.011855363845825
+Second Cross-Encoder score: -5.215928077697754
+Score margin: 8.227783441543579
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 4
+Query: What causes containers to repeatedly crash?
+Expected topic: CrashLoopBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7364)
+Rank 2: OOMKilled (Score: 0.7056)
+Rank 3: ImagePullBackOff (Score: 0.6459)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 3.8895)
+Rank 2: OOMKilled (Score: 1.8083)
+Rank 3: ImagePullBackOff (Score: 0.8066)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032258)
+Rank 3: ImagePullBackOff (RRF Score: 0.031746)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: CrashLoopBackOff (CrossEncoder Score: 6.8684)
+Rank 2: OOMKilled (CrossEncoder Score: 5.2400)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -4.5315)
+Best CrossEncoder score: 6.8684
+Top Cross-Encoder score: 6.868439674377441
+Second Cross-Encoder score: 5.239994049072266
+Score margin: 1.6284456253051758
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 5
+Query: Why is my container image pull failing?
+Expected topic: ImagePullBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.7267)
+Rank 2: CrashLoopBackOff (Score: 0.6332)
+Rank 3: Pending Pods (Score: 0.6092)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 4.8068)
+Rank 2: CrashLoopBackOff (Score: 2.3742)
+Rank 3: OOMKilled (Score: 0.6968)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: ImagePullBackOff (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032258)
+Rank 3: Pending Pods (RRF Score: 0.015873)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 5.9881)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: -3.1471)
+Rank 3: OOMKilled (CrossEncoder Score: -3.1897)
+Rank 4: Pending Pods (CrossEncoder Score: -10.7214)
+Best CrossEncoder score: 5.9881
+Top Cross-Encoder score: 5.9880900382995605
+Second Cross-Encoder score: -3.1471447944641113
+Score margin: 9.135234832763672
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 6
+Query: What should I check when a container exits unexpectedly?
+Expected topic: CrashLoopBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7114)
+Rank 2: OOMKilled (Score: 0.7082)
+Rank 3: ImagePullBackOff (Score: 0.6505)
+
+========== SPARSE RESULTS ==========
+Rank 1: OOMKilled (Score: 3.2566)
+Rank 2: ImagePullBackOff (Score: 1.7086)
+Rank 3: CrashLoopBackOff (Score: 0.7139)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: OOMKilled (RRF Score: 0.032522)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032266)
+Rank 3: ImagePullBackOff (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: 0.9049)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: -4.2203)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -5.9923)
+Best CrossEncoder score: 0.9049
+Top Cross-Encoder score: 0.9049468636512756
+Second Cross-Encoder score: -4.220344066619873
+Score margin: 5.125290930271149
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 7
+Query: How can I inspect the logs of a crashing Kubernetes pod?
+Expected topic: CrashLoopBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7273)
+Rank 2: OOMKilled (Score: 0.6767)
+Rank 3: ImagePullBackOff (Score: 0.6404)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 4.1087)
+Rank 2: OOMKilled (Score: 1.7986)
+Rank 3: ImagePullBackOff (Score: 0.8995)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032258)
+Rank 3: ImagePullBackOff (RRF Score: 0.031746)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: CrashLoopBackOff (CrossEncoder Score: 5.6076)
+Rank 2: OOMKilled (CrossEncoder Score: 5.0174)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -0.1600)
+Best CrossEncoder score: 5.6076
+Top Cross-Encoder score: 5.607572078704834
+Second Cross-Encoder score: 5.017416000366211
+Score margin: 0.590156078338623
+
+Dense dimensions: 768
+Sparse indices: 5
+Sparse values: 5
+
+============================================================
+QUERY 8
+Query: What are common reasons for an ImagePullBackOff error?
+Expected topic: ImagePullBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.7805)
+Rank 2: CrashLoopBackOff (Score: 0.6778)
+Rank 3: Pending Pods (Score: 0.6634)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 3.3616)
+Rank 2: ImagePullBackOff (Score: 2.3385)
+Rank 3: OOMKilled (Score: 1.0774)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: ImagePullBackOff (RRF Score: 0.032522)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032522)
+Rank 3: Pending Pods (RRF Score: 0.015873)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 7.5370)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: 0.8777)
+Rank 3: OOMKilled (CrossEncoder Score: -0.8311)
+Rank 4: Pending Pods (CrossEncoder Score: -8.3277)
+Best CrossEncoder score: 7.5370
+Top Cross-Encoder score: 7.536956310272217
+Second Cross-Encoder score: 0.8776541352272034
+Score margin: 6.659302175045013
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 9
+Query: How do I troubleshoot a pod that cannot be scheduled?
+Expected topic: Pending Pods
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7519)
+Rank 2: CrashLoopBackOff (Score: 0.6909)
+Rank 3: ImagePullBackOff (Score: 0.6788)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 3.3034)
+Rank 2: ImagePullBackOff (Score: 1.4159)
+Rank 3: CrashLoopBackOff (Score: 0.3858)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032002)
+Rank 3: ImagePullBackOff (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 6.1740)
+Rank 2: ImagePullBackOff (CrossEncoder Score: 0.3885)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -0.8558)
+Best CrossEncoder score: 6.1740
+Top Cross-Encoder score: 6.174015998840332
+Second Cross-Encoder score: 0.38853919506073
+Score margin: 5.785476803779602
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 10
+Query: How can I check why a pod is waiting for resources?
+Expected topic: Pending Pods
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7313)
+Rank 2: CrashLoopBackOff (Score: 0.6690)
+Rank 3: ImagePullBackOff (Score: 0.6577)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 1.2254)
+Rank 2: OOMKilled (Score: 1.1411)
+Rank 3: Pending Pods (Score: 0.2090)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032266)
+Rank 2: ImagePullBackOff (RRF Score: 0.032266)
+Rank 3: CrashLoopBackOff (RRF Score: 0.016129)
+Rank 4: OOMKilled (RRF Score: 0.016129)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: -3.7174)
+Rank 2: Pending Pods (CrossEncoder Score: -4.0751)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -7.2221)
+Rank 4: ImagePullBackOff (CrossEncoder Score: -8.4211)
+Best CrossEncoder score: -3.7174
+Top Cross-Encoder score: -3.717379570007324
+Second Cross-Encoder score: -4.075137138366699
+Score margin: 0.357757568359375
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 11
+Query: How can I identify the exact line of code causing my application to crash?
+Expected topic: CrashLoopBackOff
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.6238)
+Rank 2: OOMKilled (Score: 0.6069)
+Rank 3: ImagePullBackOff (Score: 0.5397)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 4.3508)
+Rank 2: OOMKilled (Score: 2.4657)
+Rank 3: ImagePullBackOff (Score: 0.1617)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032258)
+Rank 3: ImagePullBackOff (RRF Score: 0.031746)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: CrashLoopBackOff (CrossEncoder Score: -1.9999)
+Rank 2: OOMKilled (CrossEncoder Score: -3.5651)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -10.8972)
+Best CrossEncoder score: -1.9999
+Top Cross-Encoder score: -1.9998891353607178
+Second Cross-Encoder score: -3.565147876739502
+Score margin: 1.5652587413787842
+
+Dense dimensions: 768
+Sparse indices: 7
+Sparse values: 7
+
+============================================================
+QUERY 12
+Query: How do I fix a memory leak causing my Kubernetes container to restart?
+Expected topic: OOMKilled
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: OOMKilled (Score: 0.7452)
+Rank 2: CrashLoopBackOff (Score: 0.7166)
+Rank 3: Pending Pods (Score: 0.6433)
+
+========== SPARSE RESULTS ==========
+Rank 1: OOMKilled (Score: 4.3472)
+Rank 2: CrashLoopBackOff (Score: 2.8657)
+Rank 3: ImagePullBackOff (Score: 0.9971)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: OOMKilled (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032258)
+Rank 3: Pending Pods (RRF Score: 0.015873)
+Rank 4: ImagePullBackOff (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: 5.9100)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: 4.7199)
+Rank 3: ImagePullBackOff (CrossEncoder Score: 0.1843)
+Rank 4: Pending Pods (CrossEncoder Score: -1.0633)
+Best CrossEncoder score: 5.9100
+Top Cross-Encoder score: 5.909976959228516
+Second Cross-Encoder score: 4.719902038574219
+Score margin: 1.1900749206542969
+
+Dense dimensions: 768
+Sparse indices: 7
+Sparse values: 7
+
+============================================================
+QUERY 13
+Query: How can I configure Kubernetes image pull secrets for a private registry?
+Expected topic: ImagePullBackOff
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.6454)
+Rank 2: CrashLoopBackOff (Score: 0.5667)
+Rank 3: Pending Pods (Score: 0.5606)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 7.2140)
+Rank 2: CrashLoopBackOff (Score: 0.7981)
+Rank 3: OOMKilled (Score: 0.7728)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: ImagePullBackOff (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032258)
+Rank 3: Pending Pods (RRF Score: 0.015873)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 1.9806)
+Rank 2: OOMKilled (CrossEncoder Score: -7.5118)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -7.8267)
+Rank 4: Pending Pods (CrossEncoder Score: -8.2054)
+Best CrossEncoder score: 1.9806
+Top Cross-Encoder score: 1.9805576801300049
+Second Cross-Encoder score: -7.511760711669922
+Score margin: 9.492318391799927
+
+Dense dimensions: 768
+Sparse indices: 7
+Sparse values: 7
+
+============================================================
+QUERY 14
+Query: How do I increase CPU and memory resources for a pod stuck in Pending state?
+Expected topic: Pending Pods
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7354)
+Rank 2: OOMKilled (Score: 0.6428)
+Rank 3: CrashLoopBackOff (Score: 0.6403)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 5.3178)
+Rank 2: CrashLoopBackOff (Score: 2.9640)
+Rank 3: OOMKilled (Score: 1.4252)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032002)
+Rank 3: CrashLoopBackOff (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 2.2702)
+Rank 2: OOMKilled (CrossEncoder Score: -4.4950)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -6.0153)
+Best CrossEncoder score: 2.2702
+Top Cross-Encoder score: 2.2702243328094482
+Second Cross-Encoder score: -4.494954586029053
+Score margin: 6.765178918838501
+
+Dense dimensions: 768
+Sparse indices: 8
+Sparse values: 8
+
+============================================================
+QUERY 15
+Query: How can I troubleshoot a Pending pod caused by an unbound persistent volume claim?
+Expected topic: Pending Pods
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7307)
+Rank 2: CrashLoopBackOff (Score: 0.6583)
+Rank 3: ImagePullBackOff (Score: 0.6493)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 10.1066)
+Rank 2: CrashLoopBackOff (Score: 0.5644)
+Rank 3: OOMKilled (Score: 0.5242)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032258)
+Rank 3: ImagePullBackOff (RRF Score: 0.015873)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 7.2924)
+Rank 2: OOMKilled (CrossEncoder Score: -1.7356)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -3.6838)
+Rank 4: CrashLoopBackOff (CrossEncoder Score: -3.7041)
+Best CrossEncoder score: 7.2924
+Top Cross-Encoder score: 7.292398452758789
+Second Cross-Encoder score: -1.7356233596801758
+Score margin: 9.028021812438965
+
+Dense dimensions: 768
+Sparse indices: 8
+Sparse values: 8
+
+============================================================
+QUERY 16
+Query: How do I configure Istio service mesh traffic routing?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.5602)
+Rank 2: Pending Pods (Score: 0.5300)
+Rank 3: OOMKilled (Score: 0.5223)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.6047)
+Rank 2: OOMKilled (Score: 0.5966)
+Rank 3: ImagePullBackOff (Score: 0.5474)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032002)
+Rank 3: Pending Pods (RRF Score: 0.016129)
+Rank 4: ImagePullBackOff (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: -11.2536)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: -11.2724)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -11.3582)
+Rank 4: Pending Pods (CrossEncoder Score: -11.4066)
+Best CrossEncoder score: -11.2536
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -11.253612518310547
+Second Cross-Encoder score: -11.272429466247559
+Score margin: 0.01881694793701172
+
+Dense dimensions: 768
+Sparse indices: 6
+Sparse values: 6
+
+============================================================
+QUERY 17
+Query: How can I configure Horizontal Pod Autoscaler for my application?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.5929)
+Rank 2: Pending Pods (Score: 0.5858)
+Rank 3: OOMKilled (Score: 0.5776)
+
+========== SPARSE RESULTS ==========
+Rank 1: OOMKilled (Score: 2.1566)
+Rank 2: CrashLoopBackOff (Score: 1.9870)
+Rank 3: ImagePullBackOff (Score: 0.7090)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032522)
+Rank 2: OOMKilled (RRF Score: 0.032266)
+Rank 3: Pending Pods (RRF Score: 0.016129)
+Rank 4: ImagePullBackOff (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: -9.3931)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: -10.7433)
+Rank 3: Pending Pods (CrossEncoder Score: -11.0937)
+Rank 4: ImagePullBackOff (CrossEncoder Score: -11.2332)
+Best CrossEncoder score: -9.3931
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -9.393096923828125
+Second Cross-Encoder score: -10.743276596069336
+Score margin: 1.350179672241211
+
+Dense dimensions: 768
+Sparse indices: 5
+Sparse values: 5
+
+============================================================
+QUERY 18
+Query: How do I deploy an application using Helm charts?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.5846)
+Rank 2: Pending Pods (Score: 0.5601)
+Rank 3: OOMKilled (Score: 0.5428)
+
+========== SPARSE RESULTS ==========
+Rank 1: OOMKilled (Score: 1.9508)
+Rank 2: CrashLoopBackOff (Score: 1.6670)
+Rank 3: Pending Pods (Score: 0.5460)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032522)
+Rank 2: OOMKilled (RRF Score: 0.032266)
+Rank 3: Pending Pods (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: -11.0976)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: -11.1232)
+Rank 3: Pending Pods (CrossEncoder Score: -11.4096)
+Best CrossEncoder score: -11.0976
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -11.097596168518066
+Second Cross-Encoder score: -11.123151779174805
+Score margin: 0.02555561065673828
+
+Dense dimensions: 768
+Sparse indices: 5
+Sparse values: 5
+
+============================================================
+QUERY 19
+Query: How can I configure Kubernetes network policies?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.6071)
+Rank 2: Pending Pods (Score: 0.5968)
+Rank 3: ImagePullBackOff (Score: 0.5829)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7981)
+Rank 2: OOMKilled (Score: 0.7728)
+Rank 3: ImagePullBackOff (Score: 0.7378)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: ImagePullBackOff (RRF Score: 0.031746)
+Rank 3: Pending Pods (RRF Score: 0.016129)
+Rank 4: OOMKilled (RRF Score: 0.016129)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: -4.4964)
+Rank 2: OOMKilled (CrossEncoder Score: -4.8431)
+Rank 3: Pending Pods (CrossEncoder Score: -5.5943)
+Rank 4: CrashLoopBackOff (CrossEncoder Score: -5.6056)
+Best CrossEncoder score: -4.4964
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -4.496366500854492
+Second Cross-Encoder score: -4.843073844909668
+Score margin: 0.3467073440551758
+
+Dense dimensions: 768
+Sparse indices: 4
+Sparse values: 4
+
+============================================================
+QUERY 20
+Query: How do I set up Prometheus and Grafana monitoring for Kubernetes?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.6100)
+Rank 2: Pending Pods (Score: 0.5851)
+Rank 3: OOMKilled (Score: 0.5716)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.1934)
+Rank 2: ImagePullBackOff (Score: 0.1905)
+Rank 3: Pending Pods (Score: 0.1902)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: Pending Pods (RRF Score: 0.032002)
+Rank 3: ImagePullBackOff (RRF Score: 0.016129)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: OOMKilled (CrossEncoder Score: -6.0361)
+Rank 2: ImagePullBackOff (CrossEncoder Score: -6.5579)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -6.7276)
+Rank 4: Pending Pods (CrossEncoder Score: -7.1202)
+Best CrossEncoder score: -6.0361
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -6.036064147949219
+Second Cross-Encoder score: -6.557920455932617
+Score margin: 0.5218563079833984
+
+Dense dimensions: 768
+Sparse indices: 5
+Sparse values: 5
+
+============================================================
+QUERY 21
+Query: Which Kubernetes commands can help investigate a pod in CrashLoopBackOff?
+Expected topic: CrashLoopBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7722)
+Rank 2: OOMKilled (Score: 0.7051)
+Rank 3: ImagePullBackOff (Score: 0.6715)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 2.9384)
+Rank 2: OOMKilled (Score: 2.2526)
+Rank 3: Pending Pods (Score: 0.3992)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: OOMKilled (RRF Score: 0.032258)
+Rank 3: ImagePullBackOff (RRF Score: 0.015873)
+Rank 4: Pending Pods (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: CrashLoopBackOff (CrossEncoder Score: 5.7054)
+Rank 2: OOMKilled (CrossEncoder Score: 5.6096)
+Rank 3: ImagePullBackOff (CrossEncoder Score: 1.4514)
+Rank 4: Pending Pods (CrossEncoder Score: -1.4843)
+Best CrossEncoder score: 5.7054
+Top Cross-Encoder score: 5.705384731292725
+Second Cross-Encoder score: 5.609641075134277
+Score margin: 0.09574365615844727
+
+Dense dimensions: 768
+Sparse indices: 6
+Sparse values: 6
+
+============================================================
+QUERY 22
+Query: What does Kubernetes mean when a pod reports ImagePullBackOff?
+Expected topic: ImagePullBackOff
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.7663)
+Rank 2: CrashLoopBackOff (Score: 0.6732)
+Rank 3: Pending Pods (Score: 0.6722)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 2.5290)
+Rank 2: CrashLoopBackOff (Score: 0.4005)
+Rank 3: Pending Pods (Score: 0.3992)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: ImagePullBackOff (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032258)
+Rank 3: Pending Pods (RRF Score: 0.031746)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 6.9639)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: 4.5175)
+Rank 3: Pending Pods (CrossEncoder Score: -0.0310)
+Best CrossEncoder score: 6.9639
+Top Cross-Encoder score: 6.963908672332764
+Second Cross-Encoder score: 4.517526626586914
+Score margin: 2.4463820457458496
+
+Dense dimensions: 768
+Sparse indices: 5
+Sparse values: 5
+
+============================================================
+QUERY 23
+Query: What are common reasons the scheduler cannot place a pod on a node?
+Expected topic: Pending Pods
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7239)
+Rank 2: ImagePullBackOff (Score: 0.6833)
+Rank 3: CrashLoopBackOff (Score: 0.6659)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 5.6623)
+Rank 2: CrashLoopBackOff (Score: 1.5276)
+Rank 3: ImagePullBackOff (Score: 1.3871)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: ImagePullBackOff (RRF Score: 0.032002)
+Rank 3: CrashLoopBackOff (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 7.1994)
+Rank 2: ImagePullBackOff (CrossEncoder Score: -2.7986)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -5.3922)
+Best CrossEncoder score: 7.1994
+Top Cross-Encoder score: 7.199362754821777
+Second Cross-Encoder score: -2.7986390590667725
+Score margin: 9.99800181388855
+
+Dense dimensions: 768
+Sparse indices: 7
+Sparse values: 7
+
+============================================================
+QUERY 24
+Query: How can I investigate a Kubernetes pod that remains in Pending status?
+Expected topic: Pending Pods
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7605)
+Rank 2: CrashLoopBackOff (Score: 0.6839)
+Rank 3: ImagePullBackOff (Score: 0.6681)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 4.4160)
+Rank 2: CrashLoopBackOff (Score: 1.5757)
+Rank 3: OOMKilled (Score: 1.3173)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032258)
+Rank 3: ImagePullBackOff (RRF Score: 0.015873)
+Rank 4: OOMKilled (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 5.8578)
+Rank 2: OOMKilled (CrossEncoder Score: 2.4076)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: 1.0341)
+Rank 4: ImagePullBackOff (CrossEncoder Score: -1.3969)
+Best CrossEncoder score: 5.8578
+Top Cross-Encoder score: 5.857800483703613
+Second Cross-Encoder score: 2.4076406955718994
+Score margin: 3.450159788131714
+
+Dense dimensions: 768
+Sparse indices: 6
+Sparse values: 6
+
+============================================================
+QUERY 25
+Query: How can I investigate a container that is being terminated because of an out-of-memory error?
+Expected topic: OOMKilled
+Category: supported
+
+========== DENSE RESULTS ==========
+Rank 1: OOMKilled (Score: 0.7348)
+Rank 2: CrashLoopBackOff (Score: 0.6686)
+Rank 3: Pending Pods (Score: 0.5997)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 5.7100)
+Rank 2: OOMKilled (Score: 3.5297)
+Rank 3: ImagePullBackOff (Score: 0.6449)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: OOMKilled (RRF Score: 0.032522)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032522)
+Rank 3: Pending Pods (RRF Score: 0.015873)
+Rank 4: ImagePullBackOff (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+
+========== QUERY 25 DEBUG ==========
+
+Topic: OOMKilled
+RRF Score: 0.03252247488101534
+CrossEncoder Score: 6.258584976196289
+Document Text:
+Kubernetes Troubleshooting Guide
+
+4. OOMKilled
+
+OOMKilled occurs when a container is terminated because it
+uses more memory than its configured memory limit. Kubernetes
+may restart the container, and repeated OOMKilled events can
+cause the pod to enter CrashLoopBackOff.
+
+Common causes include application memory leaks, unexpectedly
+high memory consumption, large workloads, and memory limits
+that are too low for the application.
+
+To investigate, use:
+
+kubectl describe pod <pod-name>
+kubectl logs <pod-name> --previous
+
+In the pod description, inspect the container's Last State
+and verify whether the termination reason is OOMKilled.
+Review the container's memory requests and limits, and check
+the application's memory consumption.
+
+To resolve the issue, identify and reduce excessive memory
+usage in the application, or adjust the container memory
+limit when appropriate. Ensure the configured limit matches
+the application's actual memory requirements.
+
+Topic: CrashLoopBackOff
+RRF Score: 0.03252247488101534
+CrossEncoder Score: 4.186916351318359
+Document Text:
+Kubernetes Troubleshooting Guide
+
+1. CrashLoopBackOff
+
+CrashLoopBackOff occurs when a container repeatedly starts
+and crashes. Kubernetes attempts to restart the container
+with increasing delays.
+
+Common causes include application errors, missing environment
+variables, incorrect configurations, and failed dependencies.
+
+To troubleshoot, use:
+
+kubectl logs <pod-name>
+kubectl describe pod <pod-name>
+
+Important distinction:
+
+CrashLoopBackOff is a Kubernetes pod/container restart state,
+not a specific root cause.
+
+A container can enter CrashLoopBackOff because of application
+crashes, configuration errors, missing dependencies, or
+OOMKilled events.
+
+When investigating CrashLoopBackOff, first inspect the
+container logs and pod events to identify the actual
+termination reason.
+
+If the previous termination reason is OOMKilled, investigate
+memory consumption and container memory limits.
+
+Topic: Pending Pods
+RRF Score: 0.015873015873015872
+CrossEncoder Score: -9.367431640625
+Document Text:
+Kubernetes Troubleshooting Guide
+
+3. Pending Pods
+
+A pod remains in Pending state when Kubernetes cannot
+schedule it onto a node.
+
+Common causes include insufficient CPU or memory,
+node selectors that match no nodes, and unbound persistent
+volume claims.
+
+To troubleshoot, use:
+
+kubectl describe pod <pod-name>
+kubectl get nodes
+
+Topic: ImagePullBackOff
+RRF Score: 0.015873015873015872
+CrossEncoder Score: -5.504344940185547
+Document Text:
+Kubernetes Troubleshooting Guide
+
+2. ImagePullBackOff
+
+ImagePullBackOff occurs when Kubernetes cannot pull a
+container image from the configured container registry.
+
+Common causes include incorrect image names, invalid tags,
+authentication failures, and registry connectivity issues.
+
+To troubleshoot, verify the image name, check registry
+credentials, and inspect pod events.
+Rank 1: OOMKilled (CrossEncoder Score: 6.2586)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: 4.1869)
+Rank 3: ImagePullBackOff (CrossEncoder Score: -5.5043)
+Rank 4: Pending Pods (CrossEncoder Score: -9.3674)
+Best CrossEncoder score: 6.2586
+Top Cross-Encoder score: 6.258584976196289
+Second Cross-Encoder score: 4.186916351318359
+Score margin: 2.0716686248779297
+
+Dense dimensions: 768
+Sparse indices: 5
+Sparse values: 5
+
+============================================================
+QUERY 26
+Query: How can I verify whether credentials for a private container registry are causing image pull failures?
+Expected topic: ImagePullBackOff
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.7051)
+Rank 2: CrashLoopBackOff (Score: 0.6220)
+Rank 3: Pending Pods (Score: 0.5983)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 12.0417)
+Rank 2: OOMKilled (Score: 3.4329)
+Rank 3: CrashLoopBackOff (Score: 0.8925)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: ImagePullBackOff (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032002)
+Rank 3: OOMKilled (RRF Score: 0.016129)
+Rank 4: Pending Pods (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 4.6507)
+Rank 2: OOMKilled (CrossEncoder Score: -6.2239)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -9.2277)
+Rank 4: Pending Pods (CrossEncoder Score: -11.1485)
+Best CrossEncoder score: 4.6507
+Top Cross-Encoder score: 4.650687217712402
+Second Cross-Encoder score: -6.22391414642334
+Score margin: 10.874601364135742
+
+Dense dimensions: 768
+Sparse indices: 10
+Sparse values: 10
+
+============================================================
+QUERY 27
+Query: How do I resolve a pod that is Pending because a node does not have enough allocatable CPU?
+Expected topic: Pending Pods
+Category: partially_supported
+
+========== DENSE RESULTS ==========
+Rank 1: Pending Pods (Score: 0.7303)
+Rank 2: CrashLoopBackOff (Score: 0.6256)
+Rank 3: OOMKilled (Score: 0.6210)
+
+========== SPARSE RESULTS ==========
+Rank 1: Pending Pods (Score: 6.6135)
+Rank 2: OOMKilled (Score: 1.8304)
+Rank 3: CrashLoopBackOff (Score: 0.2071)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: Pending Pods (RRF Score: 0.032787)
+Rank 2: CrashLoopBackOff (RRF Score: 0.032002)
+Rank 3: OOMKilled (RRF Score: 0.032002)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: Pending Pods (CrossEncoder Score: 4.2880)
+Rank 2: OOMKilled (CrossEncoder Score: -4.0251)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -8.6872)
+Best CrossEncoder score: 4.2880
+Top Cross-Encoder score: 4.288043975830078
+Second Cross-Encoder score: -4.025092601776123
+Score margin: 8.313136577606201
+
+Dense dimensions: 768
+Sparse indices: 7
+Sparse values: 7
+
+============================================================
+QUERY 28
+Query: How do I configure an Ingress controller to expose services outside my Kubernetes cluster?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.5707)
+Rank 2: Pending Pods (Score: 0.5694)
+Rank 3: ImagePullBackOff (Score: 0.5614)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7981)
+Rank 2: OOMKilled (Score: 0.7728)
+Rank 3: ImagePullBackOff (Score: 0.7378)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: ImagePullBackOff (RRF Score: 0.031746)
+Rank 3: Pending Pods (RRF Score: 0.016129)
+Rank 4: OOMKilled (RRF Score: 0.016129)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: -6.6594)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: -7.4870)
+Rank 3: OOMKilled (CrossEncoder Score: -7.5722)
+Rank 4: Pending Pods (CrossEncoder Score: -7.5997)
+Best CrossEncoder score: -6.6594
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -6.659351825714111
+Second Cross-Encoder score: -7.487021446228027
+Score margin: 0.827669620513916
+
+Dense dimensions: 768
+Sparse indices: 8
+Sparse values: 8
+
+============================================================
+QUERY 29
+Query: How can I install and configure cert-manager to manage TLS certificates in Kubernetes?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.5756)
+Rank 2: ImagePullBackOff (Score: 0.5613)
+Rank 3: Pending Pods (Score: 0.5559)
+
+========== SPARSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.7981)
+Rank 2: OOMKilled (Score: 0.7728)
+Rank 3: ImagePullBackOff (Score: 0.7378)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032787)
+Rank 2: ImagePullBackOff (RRF Score: 0.032002)
+Rank 3: OOMKilled (RRF Score: 0.016129)
+Rank 4: Pending Pods (RRF Score: 0.015873)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: -6.5789)
+Rank 2: OOMKilled (CrossEncoder Score: -7.5713)
+Rank 3: CrashLoopBackOff (CrossEncoder Score: -7.6347)
+Rank 4: Pending Pods (CrossEncoder Score: -7.6869)
+Best CrossEncoder score: -6.5789
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: -6.5788960456848145
+Second Cross-Encoder score: -7.571297645568848
+Score margin: 0.9924015998840332
+
+Dense dimensions: 768
+Sparse indices: 7
+Sparse values: 7
+
+============================================================
+QUERY 30
+Query: How do I troubleshoot Kubernetes RBAC permissions for a service account?
+Expected topic: None
+Category: unsupported
+
+========== DENSE RESULTS ==========
+Rank 1: CrashLoopBackOff (Score: 0.6548)
+Rank 2: Pending Pods (Score: 0.6419)
+Rank 3: ImagePullBackOff (Score: 0.6343)
+
+========== SPARSE RESULTS ==========
+Rank 1: ImagePullBackOff (Score: 0.3810)
+Rank 2: Pending Pods (Score: 0.3804)
+Rank 3: CrashLoopBackOff (Score: 0.3720)
+
+========== HYBRID RRF RESULTS ==========
+Rank 1: CrashLoopBackOff (RRF Score: 0.032266)
+Rank 2: ImagePullBackOff (RRF Score: 0.032266)
+Rank 3: Pending Pods (RRF Score: 0.032258)
+
+========== CROSSENCODER RERANKED RESULTS ==========
+Rank 1: ImagePullBackOff (CrossEncoder Score: 2.5704)
+Rank 2: CrashLoopBackOff (CrossEncoder Score: 1.3439)
+Rank 3: Pending Pods (CrossEncoder Score: 1.0312)
+Best CrossEncoder score: 2.5704
+
+Retrieval metrics skipped: unsupported query.
+Top Cross-Encoder score: 2.5704450607299805
+Second Cross-Encoder score: 1.343919277191162
+Score margin: 1.2265257835388184
+
+Dense dimensions: 768
+Sparse indices: 6
+Sparse values: 6
+
+============================================================
+HYBRID RETRIEVAL EVALUATION COMPLETED!
+Queries evaluated: 30
+
+======================================================================
+FINAL RETRIEVAL EVALUATION
+======================================================================
+
+SUPPORTED QUERIES
+==================================================
+
+Dense RESULTS
+----------------------------------------
+Queries evaluated: 15
+Precision@1 : 100.00%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 1.0000
+
+Sparse RESULTS
+----------------------------------------
+Queries evaluated: 15
+Precision@1 : 73.33%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 0.8444
+
+Hybrid RRF RESULTS
+----------------------------------------
+Queries evaluated: 15
+Precision@1 : 93.33%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 0.9667
+
+Hybrid RRF + CrossEncoder RESULTS
+----------------------------------------
+Queries evaluated: 15
+Precision@1 : 80.00%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 0.9000
+
+PARTIALLY_SUPPORTED QUERIES
+==================================================
+
+Dense RESULTS
+----------------------------------------
+Queries evaluated: 7
+Precision@1 : 100.00%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 1.0000
+
+Sparse RESULTS
+----------------------------------------
+Queries evaluated: 7
+Precision@1 : 100.00%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 1.0000
+
+Hybrid RRF RESULTS
+----------------------------------------
+Queries evaluated: 7
+Precision@1 : 100.00%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 1.0000
+
+Hybrid RRF + CrossEncoder RESULTS
+----------------------------------------
+Queries evaluated: 7
+Precision@1 : 100.00%
+Precision@3 : 33.33%
+Recall@3    : 100.00%
+MRR         : 1.0000
+
+Unsupported queries are excluded from retrieval metrics.
+\n======================================================================
+RELEVANCE-GATE EVALUATION
+======================================================================
+\nThreshold: -10.0
+--------------------------------------------------
+True accepts       : 22
+False rejects      : 0
+False accepts      : 6
+True rejects       : 2
+Valid-query accept rate       : 100.00%
+Unsupported-query reject rate : 25.00%
+Overall accuracy              : 80.00%
+False-accepted queries:
+  - How can I configure Horizontal Pod Autoscaler for my application?
+  - How can I configure Kubernetes network policies?
+  - How do I set up Prometheus and Grafana monitoring for Kubernetes?
+  - How do I configure an Ingress controller to expose services outside my Kubernetes cluster?
+  - How can I install and configure cert-manager to manage TLS certificates in Kubernetes?
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nThreshold: -8.0
+--------------------------------------------------
+True accepts       : 22
+False rejects      : 0
+False accepts      : 5
+True rejects       : 3
+Valid-query accept rate       : 100.00%
+Unsupported-query reject rate : 37.50%
+Overall accuracy              : 83.33%
+False-accepted queries:
+  - How can I configure Kubernetes network policies?
+  - How do I set up Prometheus and Grafana monitoring for Kubernetes?
+  - How do I configure an Ingress controller to expose services outside my Kubernetes cluster?
+  - How can I install and configure cert-manager to manage TLS certificates in Kubernetes?
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nThreshold: -6.0
+--------------------------------------------------
+True accepts       : 22
+False rejects      : 0
+False accepts      : 2
+True rejects       : 6
+Valid-query accept rate       : 100.00%
+Unsupported-query reject rate : 75.00%
+Overall accuracy              : 93.33%
+False-accepted queries:
+  - How can I configure Kubernetes network policies?
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nThreshold: -5.0
+--------------------------------------------------
+True accepts       : 22
+False rejects      : 0
+False accepts      : 2
+True rejects       : 6
+Valid-query accept rate       : 100.00%
+Unsupported-query reject rate : 75.00%
+Overall accuracy              : 93.33%
+False-accepted queries:
+  - How can I configure Kubernetes network policies?
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nThreshold: -4.0
+--------------------------------------------------
+True accepts       : 22
+False rejects      : 0
+False accepts      : 1
+True rejects       : 7
+Valid-query accept rate       : 100.00%
+Unsupported-query reject rate : 87.50%
+Overall accuracy              : 96.67%
+False-accepted queries:
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nThreshold: -2.0
+--------------------------------------------------
+True accepts       : 21
+False rejects      : 1
+False accepts      : 1
+True rejects       : 7
+Valid-query accept rate       : 95.45%
+Unsupported-query reject rate : 87.50%
+Overall accuracy              : 93.33%
+False-rejected queries:
+  - How can I check why a pod is waiting for resources?
+False-accepted queries:
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nThreshold: 0.0
+--------------------------------------------------
+True accepts       : 20
+False rejects      : 2
+False accepts      : 1
+True rejects       : 7
+Valid-query accept rate       : 90.91%
+Unsupported-query reject rate : 87.50%
+Overall accuracy              : 90.00%
+False-rejected queries:
+  - How can I check why a pod is waiting for resources?
+  - How can I identify the exact line of code causing my application to crash?
+False-accepted queries:
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+\nNote:
+CrossEncoder scores are raw logits. Review false accepts and false rejects before selecting a threshold.
+A single global threshold may not separate supported and unsupported queries when their score ranges overlap.
+
+======================================================================
+COMBINED RELEVANCE-GATE EVALUATION
+======================================================================
+
+Score threshold  : -6.0
+Margin threshold : 1.2
+--------------------------------------------------
+True accepts       : 17
+False rejects      : 5
+False accepts      : 1
+True rejects       : 7
+Valid-query accept rate       : 77.27%
+Unsupported-query reject rate : 87.50%
+Overall accuracy              : 80.00%
+
+False-rejected queries:
+  - Why does my Kubernetes pod keep restarting?
+  - How can I inspect the logs of a crashing Kubernetes pod?
+  - How can I check why a pod is waiting for resources?
+  - How do I fix a memory leak causing my Kubernetes container to restart?
+  - Which Kubernetes commands can help investigate a pod in CrashLoopBackOff?
+
+False-accepted queries:
+  - How do I troubleshoot Kubernetes RBAC permissions for a service account?
+
+Combined relevance-gate evaluation completed.
