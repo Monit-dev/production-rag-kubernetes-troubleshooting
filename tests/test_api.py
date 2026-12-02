@@ -1,4 +1,4 @@
-
+import pytest
 from fastapi.testclient import TestClient
 
 from app.main import app
@@ -7,6 +7,16 @@ from unittest.mock import MagicMock, patch
 from unittest.mock import MagicMock, patch
 from google.genai.errors import ServerError
 
+@pytest.fixture(autouse=True)
+def mock_rag_initialization(monkeypatch):
+    mock_components = {
+        "qdrant_client": MagicMock()
+    }
+
+    monkeypatch.setattr(
+        "app.main.initialize_rag_components",
+        lambda: mock_components
+    )
 
 def test_home():
     with TestClient(app) as client:
