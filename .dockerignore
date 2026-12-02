@@ -1,0 +1,36 @@
+
+# Secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+
+# Git
+.git/
+.gitignore
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test and coverage artifacts
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Local experiment outputs
+# Documentation and evaluation
+docs/
+evaluation/
+experiments/
+tests/
+data/

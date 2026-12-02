@@ -20,7 +20,7 @@ def initialize_rag_components():
     client = genai.Client(api_key=api_key)
 
     qdrant_client = QdrantClient(
-        url="http://localhost:6333"
+    url=os.getenv("QDRANT_URL", "http://localhost:6333")
     )
 
     sparse_model = SparseTextEmbedding(
@@ -251,7 +251,7 @@ Answer:
 
     # Generate answer using Gemini
     response = client.models.generate_content(
-        model="gemini-3.6-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             max_output_tokens=2048,

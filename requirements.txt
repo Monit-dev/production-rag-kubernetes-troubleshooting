@@ -17,3 +17,5 @@ python-dotenv==1.2.4
 
 # Used by legacy ingestion experiments
 langchain-text-splitters==1.1.3
+
+pytest==9.2.0
